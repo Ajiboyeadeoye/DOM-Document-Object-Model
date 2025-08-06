@@ -41,5 +41,65 @@ title1.style.fontSize = '2rem';
 // const check = li.classList.contains('list-items');
 // console.log(check);
 
+let ul = document.querySelector('ul');
+// console.log(ul.parentNode);
+// console.log(ul.parentElement);
 
 
+
+// const html = document.documentElement;
+// console.log(html)
+
+// console.log(ul.childNodes);
+// console.log(ul.firstChild)
+// console.log(ul.lastChild);
+
+
+// ul.childNodes[1].style.backgroundColor = 'blue';
+
+// console.log(ul.childNodes);
+
+// console.log(ul.children);
+
+// element.addEventListener("cliick", function);
+
+const buttonTwo = document.querySelector('.btn-2');
+
+function alertBtn () {
+    alert('I also love JavaScript')
+};
+
+buttonTwo.addEventListener('click', alertBtn);
+
+// mousehover
+const newBackgrounfColor = document.querySelector('.box-3');
+
+function changeBgColor() {
+    newBackgrounfColor.style.backgroundColor = 'blue';
+}
+
+newBackgrounfColor.addEventListener('mouseover', changeBgColor);
+
+// Reveal Event
+
+const revealBtn = document.querySelector('.reveal-btn');
+
+const hiddenContent = document.querySelector('.hidden-content');
+
+function revealContent() {
+    if(hiddenContent.classList.contains('reveal-btn')) {
+        hiddenContent.classList.remove('reveal-btn')
+    } else {
+        hiddenContent.classList.add('reveal-btn')
+    }
+}
+
+revealBtn.addEventListener('click', revealContent)
+
+const submitBtn = document.querySelector('.btn-submit');
+
+function readyToSubmit() {
+    alert('You are about to submit, once this button is clicked')
+};
+
+submitBtn.addEventListener('click', readyToSubmit);

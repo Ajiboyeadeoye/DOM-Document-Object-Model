@@ -4,11 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Master DOM Manipulation: Part 1</title>
+
+    <style>
+        .hidden-content {
+            display: none;
+        }
+
+        .hidden-content.reveal-btn {
+            display: block;
+        }
+
+        .btn-submit{
+            background-color: #4CAF50; 
+            color: white; 
+            padding: 10px 20px; border: none; 
+            border-radius: 5px; 
+            cursor: pointer;
+        }
+    </style>
+
+
+
+
 </head>
 <body>
+
+    <botton class="btn-submit">click to submit</botton>
     
     <div class="container">
         <h1 id="main-heading">Favourite Movie Franchise</h1>
+        <div style="display: inline;">
+        <button onclick="alert('I love JavaScript')">Enter</button>
+        <button onclick="alert('You about leaving this website')">Leave</button>
+        <button onclick="alert('You just pressed the press button')">Press</button>
+
+        </div>
+        <div class="boxes box-2">
+            <h1 id="heading">Example 2</h1>
+            <button class="btn-2">Enter</button>
+        </div>
+        <div class="boxes box-3">
+            <h1 id="heading">Example 3</h1>
+            <button class="btn-3">Enter</button>
+        </div>
 
         <ul>
             <li class="list-items">
@@ -19,6 +57,19 @@
             <li class="list-items">Lord of the Rings</li>
             <li class="list-items">Marvel</li>
         </ul>
+    </div>
+
+    <div class="container">
+        <button class="reveal-btn boxes">Reveal More</button>
+
+        <div class="hidden-content boxes">
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Officia, adipisci quos. Quisquam ab nobis voluptatum unde. Dicta laborum exercitationem incidunt iure ab aliquam veniam ipsam aut dolores, neque at dignissimos.
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iure, eos? Ipsa dolores, nostrum numquam recusandae dolorem impedit modi delectus consequuntur voluptatum beatae quas cum est earum minima blanditiis vero. Laboriosam.
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptas fugit vel numquam iusto veritatis asperiores incidunt voluptates distinctio, magni alias aut itaque quo, consectetur nisi deleniti! Impedit autem excepturi assumenda?
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laborum asperiores fugit suscipit sequi expedita! Autem consectetur cumque culpa. Praesentium quos, alias deserunt ducimus rerum quisquam quasi aliquid laudantium ipsum nam.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit, vel natus quisquam sint distinctio blanditiis. Aliquid magni similique optio omnis ab tenetur ullam sed necessitatibus inventore, vitae, expedita provident error.
+
+        </div>
     </div>
 
 
